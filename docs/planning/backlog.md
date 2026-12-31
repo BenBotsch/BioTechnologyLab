@@ -1,0 +1,134 @@
+# Backlog
+
+Diese Datei listet alle Epics und Features. `BIO-NN` ist ein Arbeitspaket aus Kapitel 10 des [Leitfadens](../BLUEPRINT.md) und bildet hier ein Epic. Die Features `BIO-NN-NN` sind daraus und aus den Fachkapiteln abgeleitet. Nur `BIO-01-01` steht mit dieser ID bereits im Leitfaden. Abhängigkeiten zwischen Features und die Testnamen außerhalb von `BIO-01-01` sind Vorschläge.
+
+`ready` heißt, dass alle Abhängigkeiten erledigt sind. `idea` heißt, dass vor der Planung eine eigene Entscheidung nötig ist. Gültige Status sind `idea`, `planned`, `ready`, `in_progress`, `blocked`, `review`, `done` und `cancelled`.
+
+## [BIO-00](epics/BIO-00-projektgrundlage.md) Projektgrundlage
+
+Projekt, Rechtekatalog, CPU-Fixture, Kommandozeile und Modultests bilden die Grundlage aller weiteren Arbeitspakete.
+
+| Feature | Titel | Status | Priorität | Abhängig von |
+|---|---|---|---|---|
+| [BIO-00-01](features/BIO-00-01-projektgeruest-mit-uv-und-cpu-ci.md) | Projektgerüst mit uv und CPU-CI | ready | p0 | keine |
+| [BIO-00-02](features/BIO-00-02-rechtekatalog-und-manifeste.md) | Rechtekatalog und Manifeste | planned | p0 | BIO-00-01 |
+| [BIO-00-03](features/BIO-00-03-synthetische-cpu-fixtures-aus-den-eingebetteten-beispielen.md) | Synthetische CPU-Fixtures aus den eingebetteten Beispielen | planned | p0 | BIO-00-01 |
+| [BIO-00-04](features/BIO-00-04-kommandozeile-und-modultests.md) | Kommandozeile und Modultests | planned | p0 | BIO-00-03 |
+| [BIO-00-05](features/BIO-00-05-messwerte-predictions-und-laufzustaende-speichern.md) | Messwerte, Predictions und Laufzustände speichern | planned | p0 | BIO-00-02, BIO-00-04 |
+| [BIO-00-06](features/BIO-00-06-berichtsvorlage-als-statisches-html.md) | Berichtsvorlage als statisches HTML | planned | p0 | BIO-00-05 |
+
+## [BIO-01](epics/BIO-01-blattsegmentierung-und-zaehlung.md) Blattsegmentierung und Zählung
+
+Von Einzelbildern zu belastbaren Messungen. Kleine nachvollziehbare Verfahren werden bei einem Wechsel der Aufnahmebedingungen mit größeren vortrainierten Modellen verglichen.
+
+| Feature | Titel | Status | Priorität | Abhängig von |
+|---|---|---|---|---|
+| [BIO-01-01](features/BIO-01-01-separate-foreground-agreement-from-visible-instance-counting.md) | Separate foreground agreement from visible instance counting | planned | p0 | BIO-00-03 |
+| [BIO-01-02](features/BIO-01-02-datenzulassung-und-gruppierte-splits.md) | Datenzulassung und gruppierte Splits | planned | p0 | BIO-00-02 |
+| [BIO-01-03](features/BIO-01-03-klassische-baselines-p0-bis-p2.md) | Klassische Baselines P0 bis P2 | planned | p0 | BIO-01-01, BIO-01-02 |
+| [BIO-01-04](features/BIO-01-04-instanz-matching-und-zaehlmetriken.md) | Instanz-Matching und Zählmetriken | planned | p0 | BIO-01-01 |
+| [BIO-01-05](features/BIO-01-05-kalibrierung-und-projektionsflaeche.md) | Kalibrierung und Projektionsfläche | planned | p0 | BIO-01-01 |
+| [BIO-01-06](features/BIO-01-06-gelernte-modelle-p3-und-p4.md) | Gelernte Modelle P3 und P4 | planned | p0 | BIO-01-03, BIO-01-04 |
+| [BIO-01-07](features/BIO-01-07-vortrainierter-encoder-und-interaktive-spur-p5.md) | Vortrainierter Encoder und interaktive Spur P5 | planned | p0 | BIO-01-06 |
+| [BIO-01-08](features/BIO-01-08-studie-leafcount-01-und-domaenenwechsel.md) | Studie LeafCount-01 und Domänenwechsel | planned | p0 | BIO-01-03, BIO-01-04, BIO-00-05 |
+| [BIO-01-09](features/BIO-01-09-vergleichsansicht-plantvision.md) | Vergleichsansicht PlantVision | planned | p0 | BIO-01-04, BIO-00-06 |
+
+## [BIO-02](epics/BIO-02-zeitverlaeufe-und-3d-punktwolken.md) Zeitverläufe und 3D-Punktwolken
+
+Wiederholte Aufnahmen derselben Pflanze werden als Längsschnitt und als 3D-Punktwolke ausgewertet.
+
+| Feature | Titel | Status | Priorität | Abhängig von |
+|---|---|---|---|---|
+| [BIO-02-01](features/BIO-02-01-wachstumsraten-aus-wiederholungsmessungen.md) | Wachstumsraten aus Wiederholungsmessungen | planned | p2 | BIO-01-05 |
+| [BIO-02-02](features/BIO-02-02-prognose-ohne-zukuenftige-messwerte.md) | Prognose ohne zukünftige Messwerte | planned | p2 | BIO-02-01 |
+| [BIO-02-03](features/BIO-02-03-3d-punktwolken-von-arabidopsis.md) | 3D-Punktwolken von Arabidopsis | planned | p2 | BIO-02-01 |
+| [BIO-02-04](features/BIO-02-04-ansicht-growth-explorer.md) | Ansicht Growth Explorer | planned | p2 | BIO-02-02 |
+
+## [BIO-03](epics/BIO-03-holztexturen-und-mikroskopie.md) Holztexturen und Mikroskopie
+
+Geprüft wird, wie stark Gerät und Präparation die Bildklassifikation von Holzgewebe beeinflussen.
+
+| Feature | Titel | Status | Priorität | Abhängig von |
+|---|---|---|---|---|
+| [BIO-03-01](features/BIO-03-01-import-der-forest-species-database.md) | Import der Forest Species Database | planned | p2 | BIO-00-02 |
+| [BIO-03-02](features/BIO-03-02-klassische-texturbaselines-mit-kontrollvariante.md) | Klassische Texturbaselines mit Kontrollvariante | planned | p2 | BIO-03-01 |
+| [BIO-03-03](features/BIO-03-03-moderne-encoder-und-few-shot-studie.md) | Moderne Encoder und Few-Shot-Studie | planned | p2 | BIO-03-02 |
+| [BIO-03-04](features/BIO-03-04-auswertung-nach-art-und-gattung-mit-abweisung.md) | Auswertung nach Art und Gattung mit Abweisung | planned | p2 | BIO-03-02 |
+
+## [BIO-04](epics/BIO-04-wildlife-und-bioakustik.md) Wildlife und Bioakustik
+
+Bild- und Audiodaten zur Biodiversität werden unter Verteilungswechsel ausgewertet und sensible Arten geschützt.
+
+| Feature | Titel | Status | Priorität | Abhängig von |
+|---|---|---|---|---|
+| [BIO-04-01](features/BIO-04-01-schutz-sensibler-standorte-im-export.md) | Schutz sensibler Standorte im Export | planned | p2 | BIO-00-02 |
+| [BIO-04-02](features/BIO-04-02-wildtierbilder-mit-bioclip-2.md) | Wildtierbilder mit BioCLIP 2 | planned | p2 | BIO-04-01 |
+| [BIO-04-03](features/BIO-04-03-vogelstimmen.md) | Vogelstimmen | planned | p2 | BIO-04-01 |
+| [BIO-04-04](features/BIO-04-04-verteilungswechsel-und-beobachtungsabdeckung.md) | Verteilungswechsel und Beobachtungsabdeckung | planned | p2 | BIO-04-02, BIO-04-03 |
+| [BIO-04-05](features/BIO-04-05-ansicht-biodiversity.md) | Ansicht Biodiversity | planned | p2 | BIO-04-04 |
+
+## [BIO-05](epics/BIO-05-gewaesserbeobachtung.md) Gewässerbeobachtung
+
+Chlorophyll-a-Schätzungen aus Fernerkundung werden nur gegen unabhängige Referenzen bewertet.
+
+| Feature | Titel | Status | Priorität | Abhängig von |
+|---|---|---|---|---|
+| [BIO-05-01](features/BIO-05-01-datenabdeckung-und-wolkenmasken-fuer-den-yliki-see.md) | Datenabdeckung und Wolkenmasken für den Yliki-See | planned | p2 | BIO-00-02 |
+| [BIO-05-02](features/BIO-05-02-chlorophyll-a-regression-mit-zugeordneten-referenzen.md) | Chlorophyll-a-Regression mit zugeordneten Referenzen | idea | p2 | BIO-05-01 |
+| [BIO-05-03](features/BIO-05-03-unsicherheit-und-transferbericht.md) | Unsicherheit und Transferbericht | idea | p2 | BIO-05-02 |
+
+## [BIO-06](epics/BIO-06-werkstoffserien-und-uebertragbarkeit.md) Werkstoffserien und Übertragbarkeit
+
+Geprüft wird, wie gut sich Struktur-Eigenschafts-Modelle auf andere Prüfserien übertragen.
+
+| Feature | Titel | Status | Priorität | Abhängig von |
+|---|---|---|---|---|
+| [BIO-06-01](features/BIO-06-01-parser-fuer-pruefserien-von-buchenfurnier.md) | Parser für Prüfserien von Buchenfurnier | planned | p2 | BIO-00-02 |
+| [BIO-06-02](features/BIO-06-02-merkmale-und-referenzregression.md) | Merkmale und Referenzregression | planned | p2 | BIO-06-01 |
+| [BIO-06-03](features/BIO-06-03-transfermodelle-und-lernkurven.md) | Transfermodelle und Lernkurven | planned | p2 | BIO-06-02 |
+| [BIO-06-04](features/BIO-06-04-leakage-test-fuer-die-fruehprognose.md) | Leakage-Test für die Frühprognose | planned | p2 | BIO-06-03 |
+
+## [BIO-07](epics/BIO-07-lebenszyklusvergleich.md) Lebenszyklusvergleich
+
+Geprüft wird, welches Material dieselbe Funktion mit geringerer Belastung erfüllt.
+
+| Feature | Titel | Status | Priorität | Abhängig von |
+|---|---|---|---|---|
+| [BIO-07-01](features/BIO-07-01-szenariomodell-mit-referenzbeispiel.md) | Szenariomodell mit Referenzbeispiel | planned | p1 | BIO-00-03 |
+| [BIO-07-02](features/BIO-07-02-sensitivitaet-und-monte-carlo.md) | Sensitivität und Monte-Carlo | planned | p1 | BIO-07-01 |
+| [BIO-07-03](features/BIO-07-03-openlca-modellierung-und-biooekonomie-kontext.md) | openLCA-Modellierung und Bioökonomie-Kontext | planned | p1 | BIO-07-01 |
+| [BIO-07-04](features/BIO-07-04-ansicht-materials.md) | Ansicht Materials | planned | p1 | BIO-07-02, BIO-06-02 |
+
+## [BIO-08](epics/BIO-08-kontroversen-und-evidenzgraph.md) Kontroversen und Evidenzgraph
+
+Geprüft wird, was belegt und was umstritten ist. Quellen, Methodenunterschiede, Gegenbelege und offene Fragen werden sichtbar.
+
+| Feature | Titel | Status | Priorität | Abhängig von |
+|---|---|---|---|---|
+| [BIO-08-01](features/BIO-08-01-datenmodell-fuer-behauptungen-und-studienfamilien.md) | Datenmodell für Behauptungen und Studienfamilien | planned | p1 | BIO-00-05 |
+| [BIO-08-02](features/BIO-08-02-quellenadapter-fuer-studienmetadaten.md) | Quellenadapter für Studienmetadaten | planned | p1 | BIO-08-01 |
+| [BIO-08-03](features/BIO-08-03-erstes-dossier-zu-biobasierten-verpackungen.md) | Erstes Dossier zu biobasierten Verpackungen | planned | p1 | BIO-07-01, BIO-08-01 |
+| [BIO-08-04](features/BIO-08-04-retrieval-vergleich.md) | Retrieval-Vergleich | planned | p1 | BIO-08-02 |
+| [BIO-08-05](features/BIO-08-05-zusammenfassung-vergleichbarer-schaetzer.md) | Zusammenfassung vergleichbarer Schätzer | planned | p1 | BIO-08-01 |
+| [BIO-08-06](features/BIO-08-06-weitere-dossiers-aus-dem-katalog.md) | Weitere Dossiers aus dem Katalog | idea | p1 | BIO-08-03 |
+| [BIO-08-07](features/BIO-08-07-ansicht-evidence-explorer.md) | Ansicht Evidence Explorer | planned | p1 | BIO-08-03 |
+
+## [BIO-09](epics/BIO-09-studienmetadaten-und-replikationsaudit.md) Studienmetadaten und Replikationsaudit
+
+Studiendesign und publizierte Aggregatmerkmale aus Omics und medizinischer Forschung werden auf Reproduzierbarkeit geprüft.
+
+| Feature | Titel | Status | Priorität | Abhängig von |
+|---|---|---|---|---|
+| [BIO-09-01](features/BIO-09-01-gepruefte-metadatenausschnitte-und-feldzustaende.md) | Geprüfte Metadatenausschnitte und Feldzustände | planned | p2 | BIO-08-01 |
+| [BIO-09-02](features/BIO-09-02-extraktionsverfahren-im-vergleich.md) | Extraktionsverfahren im Vergleich | planned | p2 | BIO-09-01 |
+| [BIO-09-03](features/BIO-09-03-replikationsaudit.md) | Replikationsaudit | planned | p2 | BIO-09-02 |
+
+## [BIO-10](epics/BIO-10-gemeinsame-vision-funktionen.md) Gemeinsame Vision-Funktionen
+
+Generische Maskenfunktionen werden freigegeben, sobald ein zweiter Consumer sie mit identischer Semantik verwendet.
+
+| Feature | Titel | Status | Priorität | Abhängig von |
+|---|---|---|---|---|
+| [BIO-10-01](features/BIO-10-01-szenario-b01-als-vorschlag-an-researchkit.md) | Szenario B01 als Vorschlag an ResearchKit | planned | p2 | BIO-01-01 |
+| [BIO-10-02](features/BIO-10-02-funktion-measure-in-bb-research-vision-veroeffentlichen.md) | Funktion measure in bb-research-vision veröffentlichen | planned | p2 | BIO-10-01 |
+| [BIO-10-03](features/BIO-10-03-rollback-demonstrieren.md) | Rollback demonstrieren | planned | p2 | BIO-10-02 |
