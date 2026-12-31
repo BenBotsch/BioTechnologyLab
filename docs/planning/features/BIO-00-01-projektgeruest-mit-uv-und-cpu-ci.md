@@ -2,7 +2,7 @@
 id: BIO-00-01
 title: "Projektgerüst mit uv und CPU-CI"
 epic: BIO-00
-status: ready
+status: review
 priority: p0
 owner: unassigned
 depends_on: []
@@ -31,8 +31,8 @@ Es gelten die Grenzen des Leitfadens.
 
 ## Abnahme
 
-- [ ] `uv sync --locked` und die Tests laufen in einem frischen Clone
-- [ ] Die Domäne importiert keine Anbieter-SDKs
+- [x] `uv sync --locked` und die Tests laufen in einem frischen Clone
+- [x] Die Domäne importiert keine Anbieter-SDKs
 - [ ] Die CI prüft Windows und Ubuntu
 
 Zusätzlich gilt die [Definition of done](../definition-of-done.md).
@@ -60,3 +60,8 @@ keine
 
 - 2026-12-31: Aus dem Leitfaden abgeleitet. Noch keine Umsetzung und keine Messung.
 - 2026-12-31: Die Wahl der Lizenz trifft der Maintainer.
+- 2026-12-31: Gerüst umgesetzt und die MIT-Lizenz nach Wahl des Maintainers ergänzt.
+- 2026-12-31: Unter Windows liefen `uv sync --locked`, `ruff check .`, `ruff format --check .` und `mypy` ohne Befund. `pytest` bestand 14 Tests mit Python 3.12 und 3.13, mit 3.12 auch in einem frischen Clone. `pip-audit` meldete keine bekannte Schwachstelle und `actionlint` keinen Fehler.
+- 2026-12-31: Offen ist der Lauf der CI unter Ubuntu und Windows. Er beginnt erst mit einem Push.
+- 2026-12-31: Die Importprüfung wertet nur `import`-Anweisungen aus und erkennt kein dynamisches Laden. Eine Schicht `domain` gibt es noch nicht, die Regel ist mit künstlichen Verstößen getestet.
+- 2026-12-31: Aus der Definition of done treffen CPU-Demo, Daten, Modelle, Ergebnisse, Datenkarte und Modellkarte noch nicht zu, weil das Paket keine Funktion hat. ResearchKit ist noch keine Abhängigkeit, weil es kein Release gibt.

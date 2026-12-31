@@ -4,7 +4,6 @@ Diese Punkte fielen bei der Übernahme des Leitfadens auf und brauchen eine Ents
 
 | Punkt | Beschreibung |
 |---|---|
-| Lizenz | Die Zielstruktur nennt `LICENSE`, legt aber keine Lizenz fest. |
 | ResearchKit | Der Leitfaden nennt ResearchKit als geplant. Am 31. Dezember 2026 enthält das Repo die Pakete `bb-research-contracts`, `bb-research-bench` und `bb-research-testkit`. Ein `bb-research-vision` gibt es nicht. |
 | Überschneidung | Teile von BIO-00-05 und BIO-01-08 können bereits durch ResearchKit abgedeckt sein. |
 | Referenzmessungen | BIO-05 nennt keinen unabhängigen Referenzdatensatz für Chlorophyll-a. |

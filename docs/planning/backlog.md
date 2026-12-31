@@ -10,7 +10,7 @@ Projekt, Rechtekatalog, CPU-Fixture, Kommandozeile und Modultests bilden die Gru
 
 | Feature | Titel | Status | Priorität | Abhängig von |
 |---|---|---|---|---|
-| [BIO-00-01](features/BIO-00-01-projektgeruest-mit-uv-und-cpu-ci.md) | Projektgerüst mit uv und CPU-CI | ready | p0 | keine |
+| [BIO-00-01](features/BIO-00-01-projektgeruest-mit-uv-und-cpu-ci.md) | Projektgerüst mit uv und CPU-CI | review | p0 | keine |
 | [BIO-00-02](features/BIO-00-02-rechtekatalog-und-manifeste.md) | Rechtekatalog und Manifeste | planned | p0 | BIO-00-01 |
 | [BIO-00-03](features/BIO-00-03-synthetische-cpu-fixtures-aus-den-eingebetteten-beispielen.md) | Synthetische CPU-Fixtures aus den eingebetteten Beispielen | planned | p0 | BIO-00-01 |
 | [BIO-00-04](features/BIO-00-04-kommandozeile-und-modultests.md) | Kommandozeile und Modultests | planned | p0 | BIO-00-03 |

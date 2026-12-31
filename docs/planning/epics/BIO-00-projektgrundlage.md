@@ -1,7 +1,7 @@
 ---
 id: BIO-00
 title: "Projektgrundlage"
-status: ready
+status: in_progress
 priority: p0
 depends_on: []
 created_at: 2026-12-31
