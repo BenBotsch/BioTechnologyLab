@@ -2,7 +2,7 @@
 id: BIO-00-17
 title: "Wiederverwendung aus dem Portfolio prüfen"
 epic: BIO-00
-status: planned
+status: ready
 priority: p1
 owner: unassigned
 depends_on: [BIO-00-01]

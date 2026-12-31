@@ -33,6 +33,7 @@ uv run ruff check .
 uv run ruff format --check .
 uv run mypy
 uv run pytest
+uv run python scripts/validate_planning.py
 ```
 
 Also run `git status` and `git diff --check` and read the complete diff.

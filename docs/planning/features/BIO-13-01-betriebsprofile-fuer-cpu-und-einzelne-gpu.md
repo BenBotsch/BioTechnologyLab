@@ -2,7 +2,7 @@
 id: BIO-13-01
 title: "Betriebsprofile für CPU und einzelne GPU"
 epic: BIO-13
-status: planned
+status: ready
 priority: p1
 owner: unassigned
 depends_on: [BIO-00-01]

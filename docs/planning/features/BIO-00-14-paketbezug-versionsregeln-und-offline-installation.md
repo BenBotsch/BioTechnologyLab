@@ -2,7 +2,7 @@
 id: BIO-00-14
 title: "Paketbezug, Versionsregeln und Offline-Installation"
 epic: BIO-00
-status: planned
+status: ready
 priority: p2
 owner: unassigned
 depends_on: [BIO-00-01]

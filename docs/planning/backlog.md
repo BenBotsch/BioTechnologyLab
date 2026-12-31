@@ -10,9 +10,9 @@ Projekt, Rechtekatalog, CPU-Fixture, Kommandozeile und Modultests bilden die Gru
 
 | Feature | Titel | Status | Priorität | Abhängig von |
 |---|---|---|---|---|
-| [BIO-00-01](features/BIO-00-01-projektgeruest-mit-uv-und-cpu-ci.md) | Projektgerüst mit uv und CPU-CI | review | p0 | keine |
-| [BIO-00-02](features/BIO-00-02-rechtekatalog-und-manifeste.md) | Rechtekatalog und Manifeste | planned | p0 | BIO-00-01 |
-| [BIO-00-03](features/BIO-00-03-synthetische-cpu-fixtures-aus-den-eingebetteten-beispielen.md) | Synthetische CPU-Fixtures aus den eingebetteten Beispielen | planned | p0 | BIO-00-01 |
+| [BIO-00-01](features/BIO-00-01-projektgeruest-mit-uv-und-cpu-ci.md) | Projektgerüst mit uv und CPU-CI | done | p0 | keine |
+| [BIO-00-02](features/BIO-00-02-rechtekatalog-und-manifeste.md) | Rechtekatalog und Manifeste | ready | p0 | BIO-00-01 |
+| [BIO-00-03](features/BIO-00-03-synthetische-cpu-fixtures-aus-den-eingebetteten-beispielen.md) | Synthetische CPU-Fixtures aus den eingebetteten Beispielen | ready | p0 | BIO-00-01 |
 | [BIO-00-04](features/BIO-00-04-kommandozeile-und-modultests.md) | Kommandozeile und Modultests | planned | p0 | BIO-00-03 |
 | [BIO-00-05](features/BIO-00-05-messwerte-predictions-und-laufzustaende-speichern.md) | Messwerte, Predictions und Laufzustände speichern | planned | p0 | BIO-00-02, BIO-00-04 |
 | [BIO-00-06](features/BIO-00-06-berichtsvorlage-als-statisches-html.md) | Berichtsvorlage als statisches HTML | planned | p0 | BIO-00-05 |
@@ -23,10 +23,10 @@ Projekt, Rechtekatalog, CPU-Fixture, Kommandozeile und Modultests bilden die Gru
 | [BIO-00-11](features/BIO-00-11-review-und-menschliche-freigabe.md) | Review und menschliche Freigabe | planned | p1 | BIO-00-05 |
 | [BIO-00-12](features/BIO-00-12-import-fremder-ergebnisse-mit-quarantaene.md) | Import fremder Ergebnisse mit Quarantäne | planned | p2 | BIO-00-10 |
 | [BIO-00-13](features/BIO-00-13-plugins-ueber-entry-points-und-freigegebenen-katalog.md) | Plugins über Entry Points und freigegebenen Katalog | planned | p2 | BIO-00-09 |
-| [BIO-00-14](features/BIO-00-14-paketbezug-versionsregeln-und-offline-installation.md) | Paketbezug, Versionsregeln und Offline-Installation | planned | p2 | BIO-00-01 |
+| [BIO-00-14](features/BIO-00-14-paketbezug-versionsregeln-und-offline-installation.md) | Paketbezug, Versionsregeln und Offline-Installation | ready | p2 | BIO-00-01 |
 | [BIO-00-15](features/BIO-00-15-shadow-mode-und-feature-flag.md) | Shadow Mode und Feature Flag | planned | p2 | BIO-00-08 |
 | [BIO-00-16](features/BIO-00-16-transactional-outbox-fuer-asynchronen-betrieb.md) | Transactional Outbox für asynchronen Betrieb | idea | p3 | BIO-11-01 |
-| [BIO-00-17](features/BIO-00-17-wiederverwendung-aus-dem-portfolio-pruefen.md) | Wiederverwendung aus dem Portfolio prüfen | planned | p1 | BIO-00-01 |
+| [BIO-00-17](features/BIO-00-17-wiederverwendung-aus-dem-portfolio-pruefen.md) | Wiederverwendung aus dem Portfolio prüfen | ready | p1 | BIO-00-01 |
 
 ## [BIO-01](epics/BIO-01-blattsegmentierung-und-zaehlung.md) Blattsegmentierung und Zählung
 
@@ -181,13 +181,13 @@ Betriebsprofile, Bedrohungsmodell, CI/CD und Wiederherstellung sind umgesetzt un
 
 | Feature | Titel | Status | Priorität | Abhängig von |
 |---|---|---|---|---|
-| [BIO-13-01](features/BIO-13-01-betriebsprofile-fuer-cpu-und-einzelne-gpu.md) | Betriebsprofile für CPU und einzelne GPU | planned | p1 | BIO-00-01 |
+| [BIO-13-01](features/BIO-13-01-betriebsprofile-fuer-cpu-und-einzelne-gpu.md) | Betriebsprofile für CPU und einzelne GPU | ready | p1 | BIO-00-01 |
 | [BIO-13-02](features/BIO-13-02-datenklassen-datenschutz-und-telemetrie.md) | Datenklassen, Datenschutz und Telemetrie | planned | p1 | BIO-00-02 |
 | [BIO-13-03](features/BIO-13-03-isolierte-verarbeitung-fremder-medien-und-archive.md) | Isolierte Verarbeitung fremder Medien und Archive | planned | p2 | BIO-00-09 |
-| [BIO-13-04](features/BIO-13-04-integritaet-von-modellartefakten-und-paketen.md) | Integrität von Modellartefakten und Paketen | planned | p1 | BIO-00-01 |
+| [BIO-13-04](features/BIO-13-04-integritaet-von-modellartefakten-und-paketen.md) | Integrität von Modellartefakten und Paketen | ready | p1 | BIO-00-01 |
 | [BIO-13-05](features/BIO-13-05-objektbezogene-autorisierung.md) | Objektbezogene Autorisierung | idea | p3 | BIO-11-01 |
 | [BIO-13-06](features/BIO-13-06-cache-schluessel-und-trennung-der-testdaten.md) | Cache-Schlüssel und Trennung der Testdaten | planned | p1 | BIO-00-10 |
-| [BIO-13-07](features/BIO-13-07-ci-stufen-fuer-pull-requests.md) | CI-Stufen für Pull Requests | planned | p1 | BIO-00-01 |
+| [BIO-13-07](features/BIO-13-07-ci-stufen-fuer-pull-requests.md) | CI-Stufen für Pull Requests | ready | p1 | BIO-00-01 |
 | [BIO-13-08](features/BIO-13-08-merge-stufe-mit-wheels-image-und-sbom.md) | Merge-Stufe mit Wheels, Image und SBOM | planned | p2 | BIO-13-07 |
 | [BIO-13-09](features/BIO-13-09-geplanter-dev-benchmarklauf.md) | Geplanter Dev-Benchmarklauf | planned | p2 | BIO-13-07, BIO-12-01 |
 | [BIO-13-10](features/BIO-13-10-release-und-nachlauf.md) | Release und Nachlauf | planned | p2 | BIO-13-08, BIO-00-11 |

@@ -2,7 +2,7 @@
 id: BIO-00-03
 title: "Synthetische CPU-Fixtures aus den eingebetteten Beispielen"
 epic: BIO-00
-status: planned
+status: ready
 priority: p0
 owner: unassigned
 depends_on: [BIO-00-01]

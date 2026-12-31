@@ -2,7 +2,7 @@
 id: BIO-00-01
 title: "Projektgerüst mit uv und CPU-CI"
 epic: BIO-00
-status: review
+status: done
 priority: p0
 owner: unassigned
 depends_on: []
@@ -33,7 +33,7 @@ Es gelten die Grenzen des Leitfadens.
 
 - [x] `uv sync --locked` und die Tests laufen in einem frischen Clone
 - [x] Die Domäne importiert keine Anbieter-SDKs
-- [ ] Die CI prüft Windows und Ubuntu
+- [x] Die CI prüft Windows und Ubuntu
 
 Zusätzlich gilt die [Definition of done](../definition-of-done.md).
 
@@ -65,3 +65,4 @@ keine
 - 2026-12-31: Offen ist der Lauf der CI unter Ubuntu und Windows. Er beginnt erst mit einem Push.
 - 2026-12-31: Die Importprüfung wertet nur `import`-Anweisungen aus und erkennt kein dynamisches Laden. Eine Schicht `domain` gibt es noch nicht, die Regel ist mit künstlichen Verstößen getestet.
 - 2026-12-31: Aus der Definition of done treffen CPU-Demo, Daten, Modelle, Ergebnisse, Datenkarte und Modellkarte noch nicht zu, weil das Paket keine Funktion hat. ResearchKit ist noch keine Abhängigkeit, weil es kein Release gibt.
+- 2026-12-31: Der [CI-Lauf 53023389969](https://github.com/BenBotsch/BioTechnologyLab/actions/runs/53023389969) zu Commit `0e74127` war unter `ubuntu-24.04` und `windows-2025` erfolgreich. Damit sind die Abnahmekriterien erfüllt.
