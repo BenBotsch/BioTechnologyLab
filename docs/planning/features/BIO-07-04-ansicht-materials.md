@@ -5,7 +5,7 @@ epic: BIO-07
 status: planned
 priority: p1
 owner: unassigned
-depends_on: [BIO-07-02, BIO-06-02]
+depends_on: [BIO-07-02, BIO-06-02, BIO-11-03]
 created_at: 2026-12-31
 updated_at: 2026-12-31
 ---
@@ -42,7 +42,7 @@ Zusätzlich gilt die [Definition of done](../definition-of-done.md).
 
 ## Abhängig von
 
-[BIO-07-02](BIO-07-02-sensitivitaet-und-monte-carlo.md), [BIO-06-02](BIO-06-02-merkmale-und-referenzregression.md)
+[BIO-07-02](BIO-07-02-sensitivitaet-und-monte-carlo.md), [BIO-06-02](BIO-06-02-merkmale-und-referenzregression.md), [BIO-11-03](BIO-11-03-web-oberflaeche-als-grundgeruest.md)
 
 ## Quelle
 

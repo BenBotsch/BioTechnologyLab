@@ -30,7 +30,7 @@ Der öffentliche Export enthält keinen präzisen geschützten Standort.
 | [BIO-04-02](../features/BIO-04-02-wildtierbilder-mit-bioclip-2.md) | Wildtierbilder mit BioCLIP 2 | [BIO-04-01](../features/BIO-04-01-schutz-sensibler-standorte-im-export.md) |
 | [BIO-04-03](../features/BIO-04-03-vogelstimmen.md) | Vogelstimmen | [BIO-04-01](../features/BIO-04-01-schutz-sensibler-standorte-im-export.md) |
 | [BIO-04-04](../features/BIO-04-04-verteilungswechsel-und-beobachtungsabdeckung.md) | Verteilungswechsel und Beobachtungsabdeckung | [BIO-04-02](../features/BIO-04-02-wildtierbilder-mit-bioclip-2.md), [BIO-04-03](../features/BIO-04-03-vogelstimmen.md) |
-| [BIO-04-05](../features/BIO-04-05-ansicht-biodiversity.md) | Ansicht Biodiversity | [BIO-04-04](../features/BIO-04-04-verteilungswechsel-und-beobachtungsabdeckung.md) |
+| [BIO-04-05](../features/BIO-04-05-ansicht-biodiversity.md) | Ansicht Biodiversity | [BIO-04-04](../features/BIO-04-04-verteilungswechsel-und-beobachtungsabdeckung.md), [BIO-11-03](../features/BIO-11-03-web-oberflaeche-als-grundgeruest.md) |
 
 ## Quelle
 

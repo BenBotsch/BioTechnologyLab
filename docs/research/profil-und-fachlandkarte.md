@@ -1,6 +1,12 @@
 # Forschungsprofil und Fachlandkarte
 
-> Unveränderter Auszug aus dem [Leitfaden](../BLUEPRINT.md), Zeilen 20 bis 47. Stand der Quelle: 31. Dezember 2026.
+> Unveränderter Auszug aus dem [Leitfaden](../BLUEPRINT.md), Zeilen 3 bis 7, 20 bis 47. Stand der Quelle: 31. Dezember 2026.
+
+**Wie verlässlich sind biologische Messungen, wenn sich Aufnahmebedingungen, Datengrundlage oder Bewertungsmaßstab ändern?**
+
+Forschungs- und Implementierungsleitfaden für das öffentliche GitHub-Portfolio von Ben Botsch · Stand 31. Dezember 2026
+
+**Schnellstart.** Kapitel 2 enthält ein ausführbares Python-Beispiel, bei dem eine perfekte Flächenmessung einen Zählfehler verdeckt. Kapitel 4 zeigt, wie die Lebensdauer eines Produkts das Ergebnis eines Umweltvergleichs umkehren kann. Beide Blöcke sind unabhängig unter Python 3.12 ohne Zusatzpakete ausführbar. Das Repo, die Pakete und die Benchmarks sind als Entwurf beschrieben. Beispielwerte sind konstruiert.
 
 ## Was ein Besucher in zwei Minuten ausprobieren kann
 

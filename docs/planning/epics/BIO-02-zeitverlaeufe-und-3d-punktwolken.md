@@ -29,7 +29,7 @@ Die zurückgehaltene Pflanze ist getrennt. Kein zukünftiger Messwert gelangt in
 | [BIO-02-01](../features/BIO-02-01-wachstumsraten-aus-wiederholungsmessungen.md) | Wachstumsraten aus Wiederholungsmessungen | [BIO-01-05](../features/BIO-01-05-kalibrierung-und-projektionsflaeche.md) |
 | [BIO-02-02](../features/BIO-02-02-prognose-ohne-zukuenftige-messwerte.md) | Prognose ohne zukünftige Messwerte | [BIO-02-01](../features/BIO-02-01-wachstumsraten-aus-wiederholungsmessungen.md) |
 | [BIO-02-03](../features/BIO-02-03-3d-punktwolken-von-arabidopsis.md) | 3D-Punktwolken von Arabidopsis | [BIO-02-01](../features/BIO-02-01-wachstumsraten-aus-wiederholungsmessungen.md) |
-| [BIO-02-04](../features/BIO-02-04-ansicht-growth-explorer.md) | Ansicht Growth Explorer | [BIO-02-02](../features/BIO-02-02-prognose-ohne-zukuenftige-messwerte.md) |
+| [BIO-02-04](../features/BIO-02-04-ansicht-growth-explorer.md) | Ansicht Growth Explorer | [BIO-02-02](../features/BIO-02-02-prognose-ohne-zukuenftige-messwerte.md), [BIO-11-03](../features/BIO-11-03-web-oberflaeche-als-grundgeruest.md) |
 
 ## Quelle
 

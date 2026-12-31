@@ -11,3 +11,5 @@ Diese Punkte fielen bei der Übernahme des Leitfadens auf und brauchen eine Ents
 | Zweiter Consumer | BIO-10 setzt voraus, dass SyntheticDataLab dieselbe Maskenfunktion mit identischer Semantik nutzt. |
 | Quellen | Die Links im [Quellenregister](../research/register.md) sind noch nicht geprüft. |
 | Zahlenangaben | Angaben zu Datensätzen wie Bild-, Datei- und Artenzahlen stammen aus dem Leitfaden und sind nicht nachgeprüft. |
+| Zusätzliche Epics | BIO-11 bis BIO-13 und ihre Prioritäten sind ein Vorschlag. Der Leitfaden nennt dafür kein Arbeitspaket. |
+| Themen mit Status `idea` | Sie sind an eine Bedingung geknüpft oder haben noch keine Datengrundlage. |

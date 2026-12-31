@@ -7,7 +7,7 @@
 | [Roadmap](planning/roadmap.md) | Reihenfolge, Priorisierung und Arbeitsauftrag |
 | [Definition of done](planning/definition-of-done.md) | gemeinsame Abschlusskriterien |
 | [Feature-Vorlage](planning/feature-template.md) | Form einer Feature-Datei |
-| [Ideen](planning/ideas.md) | Themen ohne Arbeitspaket |
+| [Zuordnung](planning/traceability.md) | Zeilen des Leitfadens und zugehörige Features |
 | [Offene Punkte](planning/open-questions.md) | zu treffende Entscheidungen |
 | [Architektur](architecture/overview.md) | Struktur und Design Patterns |
 | [Bibliotheken und Pakete](architecture/reuse-and-packaging.md) | Wiederverwendung im Portfolio und Szenario B01 |

@@ -35,6 +35,7 @@ B01 zeigt perfekte Flächen-IoU bei falscher Anzahl. Es gibt kein Gruppenleck.
 | [BIO-01-07](../features/BIO-01-07-vortrainierter-encoder-und-interaktive-spur-p5.md) | Vortrainierter Encoder und interaktive Spur P5 | [BIO-01-06](../features/BIO-01-06-gelernte-modelle-p3-und-p4.md) |
 | [BIO-01-08](../features/BIO-01-08-studie-leafcount-01-und-domaenenwechsel.md) | Studie LeafCount-01 und Domänenwechsel | [BIO-01-03](../features/BIO-01-03-klassische-baselines-p0-bis-p2.md), [BIO-01-04](../features/BIO-01-04-instanz-matching-und-zaehlmetriken.md), [BIO-00-05](../features/BIO-00-05-messwerte-predictions-und-laufzustaende-speichern.md) |
 | [BIO-01-09](../features/BIO-01-09-vergleichsansicht-plantvision.md) | Vergleichsansicht PlantVision | [BIO-01-04](../features/BIO-01-04-instanz-matching-und-zaehlmetriken.md), [BIO-00-06](../features/BIO-00-06-berichtsvorlage-als-statisches-html.md) |
+| [BIO-01-10](../features/BIO-01-10-annotationen-und-inter-annotator-abweichung.md) | Annotationen und Inter-Annotator-Abweichung | [BIO-01-02](../features/BIO-01-02-datenzulassung-und-gruppierte-splits.md) |
 
 ## Quelle
 

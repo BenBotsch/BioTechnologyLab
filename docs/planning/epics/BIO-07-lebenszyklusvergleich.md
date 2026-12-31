@@ -29,7 +29,7 @@ Die Werte 50, 40 und 85 aus dem Referenzbeispiel sind reproduziert.
 | [BIO-07-01](../features/BIO-07-01-szenariomodell-mit-referenzbeispiel.md) | Szenariomodell mit Referenzbeispiel | [BIO-00-03](../features/BIO-00-03-synthetische-cpu-fixtures-aus-den-eingebetteten-beispielen.md) |
 | [BIO-07-02](../features/BIO-07-02-sensitivitaet-und-monte-carlo.md) | Sensitivität und Monte-Carlo | [BIO-07-01](../features/BIO-07-01-szenariomodell-mit-referenzbeispiel.md) |
 | [BIO-07-03](../features/BIO-07-03-openlca-modellierung-und-biooekonomie-kontext.md) | openLCA-Modellierung und Bioökonomie-Kontext | [BIO-07-01](../features/BIO-07-01-szenariomodell-mit-referenzbeispiel.md) |
-| [BIO-07-04](../features/BIO-07-04-ansicht-materials.md) | Ansicht Materials | [BIO-07-02](../features/BIO-07-02-sensitivitaet-und-monte-carlo.md), [BIO-06-02](../features/BIO-06-02-merkmale-und-referenzregression.md) |
+| [BIO-07-04](../features/BIO-07-04-ansicht-materials.md) | Ansicht Materials | [BIO-07-02](../features/BIO-07-02-sensitivitaet-und-monte-carlo.md), [BIO-06-02](../features/BIO-06-02-merkmale-und-referenzregression.md), [BIO-11-03](../features/BIO-11-03-web-oberflaeche-als-grundgeruest.md) |
 
 ## Quelle
 

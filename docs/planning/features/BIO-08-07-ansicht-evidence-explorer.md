@@ -5,7 +5,7 @@ epic: BIO-08
 status: planned
 priority: p1
 owner: unassigned
-depends_on: [BIO-08-03]
+depends_on: [BIO-08-03, BIO-11-03]
 created_at: 2026-12-31
 updated_at: 2026-12-31
 ---
@@ -42,7 +42,7 @@ Zusätzlich gilt die [Definition of done](../definition-of-done.md).
 
 ## Abhängig von
 
-[BIO-08-03](BIO-08-03-erstes-dossier-zu-biobasierten-verpackungen.md)
+[BIO-08-03](BIO-08-03-erstes-dossier-zu-biobasierten-verpackungen.md), [BIO-11-03](BIO-11-03-web-oberflaeche-als-grundgeruest.md)
 
 ## Quelle
 
