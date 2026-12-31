@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "BioTechnologyLab"
+abstract: "Reproducible computational biotechnology benchmarks for plant phenotyping, biological imaging, biodiversity, biobased materials and scientific evidence assessment."
+type: software
+authors:
+  - family-names: Botsch
+    given-names: Benny
+repository-code: "https://github.com/BenBotsch/BioTechnologyLab"
+license: MIT
