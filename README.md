@@ -15,6 +15,18 @@ uv sync --locked
 uv run pytest
 ```
 
+## Checks
+
+The CI runs these checks on Ubuntu and Windows and also audits the locked dependencies.
+
+```sh
+uv run ruff check .
+uv run ruff format --check .
+uv run mypy
+uv run pytest
+uv run python scripts/validate_planning.py
+```
+
 ## Planned architecture
 
 ```mermaid
@@ -35,7 +47,7 @@ The package is a modular monolith under `src/biotechnologylab/`. Modules are add
 
 ## Documentation
 
-The planning documents are written in German. Start with the [documentation index](docs/README.md) or the [backlog](docs/planning/backlog.md).
+The planning documents are written in German. Start with the [documentation index](docs/README.md) or the [backlog](docs/planning/backlog.md). Decisions are recorded in [docs/adr](docs/adr/README.md) and changes in the [changelog](CHANGELOG.md).
 
 ## License
 

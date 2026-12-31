@@ -9,6 +9,8 @@
 | [Feature-Vorlage](planning/feature-template.md) | Form einer Feature-Datei |
 | [Zuordnung](planning/traceability.md) | Zeilen des Leitfadens und zugehörige Features |
 | [Offene Punkte](planning/open-questions.md) | zu treffende Entscheidungen |
+| [Verlauf](planning/worklog.md) | Aufbau des Projekts, Commits und CI-Läufe |
+| [Entscheidungen](adr/README.md) | Architecture Decision Records |
 | [Architektur](architecture/overview.md) | Struktur und Design Patterns |
 | [Bibliotheken und Pakete](architecture/reuse-and-packaging.md) | Wiederverwendung im Portfolio und Szenario B01 |
 | [Datenverträge](architecture/data-contracts.md) | Objekte, Ports, Schema und Datenbankkern |
