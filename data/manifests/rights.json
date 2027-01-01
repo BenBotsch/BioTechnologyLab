@@ -1,0 +1,10 @@
+{
+  "schema_rev": "bio.rights@1",
+  "rights": [
+    {
+      "id": "synthetic-demo",
+      "title": "Synthetic data created in this repository, MIT license",
+      "allowed_uses": ["development", "regression", "redistribution"]
+    }
+  ]
+}

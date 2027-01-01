@@ -22,8 +22,9 @@
 **Central question:** How reliable are biological measurements when recording conditions, data basis
 or evaluation standard change?
 
-> **Status.** Project skeleton. The package installs and its checks run, but it has no functions, data
-> or measured results yet. All example values in the documentation are constructed.
+> **Status.** Early foundation. The package validates a rights catalogue, dataset manifests and split
+> manifests as described in the [data card](DATA_CARD.md). It has no datasets or measured results yet.
+> All example values in the documentation are constructed.
 
 ## Contents
 
@@ -61,7 +62,7 @@ The plan sets these rules for the evaluation.
 
 | Part | Where |
 |---|---|
-| Package, still without functions | `src/biotechnologylab/` |
+| Package, so far with manifest validation | `src/biotechnologylab/` |
 | Tests of import boundaries, wheel and planning files | `tests/` |
 | Research and implementation guide (German) | [docs/BLUEPRINT.md](docs/BLUEPRINT.md) |
 | Study design and statistics (German) | [docs/research/benchmarking.md](docs/research/benchmarking.md) |
@@ -140,7 +141,7 @@ uv sync --locked
 
 ## Usage
 
-There is no function for biological data yet. The package can be imported and its checks run.
+There is no function for biological data yet. The package validates manifests, and its checks run.
 
 **Version.**
 
@@ -161,7 +162,7 @@ uv run pytest
 
 ## Results
 
-There are no functions, data or measured results yet. A value is published only with a reproducible
+There are no datasets or measured results yet. A value is published only with a reproducible
 command and a result file.
 
 | Quantity of the planned study `bio-leaf-001` | Value |
@@ -206,7 +207,7 @@ data enters a release.
 ## Project layout
 
 ```text
-src/biotechnologylab/  package, still without functions
+src/biotechnologylab/  package, so far with manifest validation
 tests/                 import boundaries, wheel and planning checks
 scripts/               planning check
 docs/                  guide, research, architecture, decisions, planning and this README's banner

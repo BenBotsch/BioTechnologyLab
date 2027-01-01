@@ -8,3 +8,4 @@ A record describes a decision that affects more than one feature. An accepted re
 | [ADR-002](ADR-002-mit-license.md) | MIT license | accepted |
 | [ADR-003](ADR-003-import-boundaries.md) | Import boundaries of the inner layers | proposed |
 | [ADR-004](ADR-004-views-depend-on-web-interface.md) | Views depend on the web interface | accepted |
+| [ADR-005](ADR-005-units-in-dataset-manifest.md) | Units in the dataset manifest | accepted |

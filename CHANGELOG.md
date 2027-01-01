@@ -13,3 +13,4 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). The package 
 - CI on Ubuntu and Windows with lint, type checks, tests, planning check and dependency audit.
 - MIT license, security policy, citation file and agent rules.
 - Architecture decision records and a work log.
+- Rights catalogue, dataset and split manifests with strict validation, and a data card.
